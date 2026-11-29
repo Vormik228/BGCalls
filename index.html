@@ -136,7 +136,29 @@ const firebaseConfig = {
 const iceServers = [
   { urls: "stun:stun.l.google.com:19302" },
   { urls: "stun:stun1.l.google.com:19302" },
-  // { urls: "turn:ВАШ_TURN_ХОСТ:3478", username: "ПОЛЬЗОВАТЕЛЬ", credential: "ПАРОЛЬ" },
+{
+    urls: "stun:stun.relay.metered.ca:80",
+  },
+  {
+    urls: "turn:eu-west.relay.metered.ca:80",
+    username: "c0cebea144b2bf269a68b191",
+    credential: "5XKW0+qNY5aX984S",
+  },
+  {
+    urls: "turn:eu-west.relay.metered.ca:80?transport=tcp",
+    username: "c0cebea144b2bf269a68b191",
+    credential: "5XKW0+qNY5aX984S",
+  },
+  {
+    urls: "turn:eu-west.relay.metered.ca:443",
+    username: "c0cebea144b2bf269a68b191",
+    credential: "5XKW0+qNY5aX984S",
+  },
+  {
+    urls: "turns:eu-west.relay.metered.ca:443?transport=tcp",
+    username: "c0cebea144b2bf269a68b191",
+    credential: "5XKW0+qNY5aX984S",
+  },
 ];
 /* ======================================================== */
 
